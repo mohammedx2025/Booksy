@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.nav{
+    padding: 10px;
+    background-color: pink;
+}
+.container{
+    padding: 10px;
+}
+.book-contain{
+    padding: 15px;
+    width: 25%;
+    background-color: black;
+    color: pink;
+    border: 10px;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+.book-contain button{
+    background-color: pink;
+    border-radius: 10px;
+    padding: 5px;
+}
+.add{
+    background-color: pink;
+    color: black;
+    border-radius: 100%;
+    padding: 20px;
+    font-size: xx-large;
+    bottom: 30px;
+    right: 30px;
+    position: fixed;
+}
+.overlay{
+    background-color: black;
+    opacity: 0.8;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    z-index: 1;
+    display: none;
+}
+.overlay-box{
+    background-color: pink;
+    width: 40%;
+    padding: 40px;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 2;
+    top: 20%;
+    left: 25%;
+    display: none;
+}
+.overlay-box input{
+    background-color: transparent;
+    width: 100%;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    border-bottom: solid black 2px;
+}
+.overlay-box textarea{
+    background-color: transparent;
+    width: 100%;
+    
+    padding: 10px;
+    margin: 10px;
+    border: solid black 2px;
+}
+.overlay-box input::placeholder{
+    color: black;
+}
+.overlay-box textarea::placeholder{
+    color: black;
+    
+}
+.overlay-box button{
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    padding-right:20px;
+    padding-top: 5px;
+    margin: 10px;
+}
+.overlay-box input:focus{
+    outline: none;
+}
+.overlay-box textarea:focus{
+    outline: none;
+}
